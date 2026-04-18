@@ -1,0 +1,39 @@
+{
+  "name": "recipe-management-system",
+  "version": "1.0.0",
+  "description": "Production-ready recipe management system using HTML, CSS, JavaScript, Express, and MySQL.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "jest",
+    "lint": "node --check src/server.js && node --check src/app.js && node --check src/config/db.js && node --check src/config/env.js && node --check src/middleware/auth.js && node --check src/middleware/errorHandler.js && node --check src/routes/authRoutes.js && node --check src/routes/healthRoutes.js && node --check src/routes/profileRoutes.js && node --check src/routes/recipeRoutes.js && node --check src/routes/reviewRoutes.js && node --check src/services/recipeProvider.js && node --check src/utils/token.js && node --check public/app.js"
+  },
+  "keywords": [
+    "recipes",
+    "express",
+    "mysql",
+    "vanilla-js"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.11.3"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.7",
+    "supertest": "^7.0.0"
+  }
+}
+

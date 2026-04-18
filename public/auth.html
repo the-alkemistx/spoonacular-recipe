@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auth | Recipe Management</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="auth">
+    <header class="site-header">
+      <div class="shell nav-row">
+        <a class="brand" href="/">Recipe Management</a>
+        <nav class="site-nav">
+          <a href="/">Home</a>
+          <a href="/recipes.html">Recipes</a>
+          <a href="/profile.html">Profile</a>
+          <a href="/auth.html">Auth</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell page">
+      <section class="auth-grid">
+        <aside class="panel auth-hero">
+          <h1>Cook smarter with personalized recipes</h1>
+          <p class="muted">Sign in to unlock your profile-based recipe recommendations, manage reviews, and save your dietary preferences.</p>
+          <ul class="feature-list">
+            <li>Profile-aware search and recipe tags</li>
+            <li>Secure login with session persistence</li>
+            <li>Save allergies and dietary restrictions</li>
+          </ul>
+        </aside>
+
+        <section class="panel auth-panel">
+          <div class="auth-tabs">
+            <button type="button" class="auth-tab active" data-target="login">Login</button>
+            <button type="button" class="auth-tab" data-target="register">Sign up</button>
+          </div>
+
+          <div class="auth-forms">
+            <form id="login-form" class="stack auth-form active-form" action="#" method="post" onsubmit="return false;">
+              <h1>Welcome back</h1>
+              <p class="muted">Login to continue your recipe journey.</p>
+              <div class="input-container">
+                <input name="email" type="email" class="input" required />
+                <label class="label">Email</label>
+                <div class="topline"></div>
+                <div class="underline"></div>
+              </div>
+              <div class="input-container">
+                <input name="password" type="password" class="input" required />
+                <label class="label">Password</label>
+                <div class="topline"></div>
+                <div class="underline"></div>
+              </div>
+              <button type="submit" class="button">Login</button>
+            </form>
+
+            <form id="register-form" class="stack auth-form" action="#" method="post" onsubmit="return false;">
+              <h1>Create account</h1>
+              <p class="muted">Join now and personalize your meal recommendations.</p>
+              <div class="input-container">
+                <input name="fullName" class="input" required />
+                <label class="label">Full Name</label>
+                <div class="topline"></div>
+                <div class="underline"></div>
+              </div>
+              <div class="input-container">
+                <input name="email" type="email" class="input" required />
+                <label class="label">Email</label>
+                <div class="topline"></div>
+                <div class="underline"></div>
+              </div>
+              <div class="input-container">
+                <input name="password" type="password" class="input" required />
+                <label class="label">Password</label>
+                <div class="topline"></div>
+                <div class="underline"></div>
+              </div>
+              <div class="input-container">
+                <select name="cookingSkillLevel" class="input">
+                  <option value="beginner">Beginner</option>
+                  <option value="intermediate">Intermediate</option>
+                  <option value="advanced">Advanced</option>
+                </select>
+                <label class="label">Cooking Skill Level</label>
+                <div class="topline"></div>
+                <div class="underline"></div>
+              </div>
+              <button type="submit" class="button">Register</button>
+            </form>
+          </div>
+
+          <div class="auth-switch">
+            <span id="auth-switch-note">Not a user? <button type="button" id="show-register" class="link-button">Sign up</button></span>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" hidden></div>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
+

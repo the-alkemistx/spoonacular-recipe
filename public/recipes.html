@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipes | Recipe Management</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="recipes">
+    <header class="site-header">
+      <div class="shell nav-row">
+        <a class="brand" href="/">Recipe Management</a>
+        <nav class="site-nav">
+          <a href="/">Home</a>
+          <a href="/recipes.html">Recipes</a>
+          <a href="/profile.html">Profile</a>
+          <a href="/auth.html">Auth</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell page">
+      <section class="panel stack">
+        <div class="section-head">
+          <div>
+            <h1>Recipes</h1>
+            <p class="muted">Search live against Spoonacular. Results are cached locally for detail pages and reviews.</p>
+          </div>
+          <button id="sync-recipes" class="button">Refresh Cache</button>
+        </div>
+
+        <form id="search-form" class="search-grid" action="#" method="post" onsubmit="return false;">
+          <div class="input-container">
+            <input name="query" class="input" />
+            <label class="label">Search recipes</label>
+            <div class="topline"></div>
+            <div class="underline"></div>
+          </div>
+          <div class="input-container">
+            <input name="cuisine" class="input" />
+            <label class="label">Cuisine</label>
+            <div class="topline"></div>
+            <div class="underline"></div>
+          </div>
+          <div class="input-container">
+            <input name="mealType" class="input" />
+            <label class="label">Meal type</label>
+            <div class="topline"></div>
+            <div class="underline"></div>
+          </div>
+          <div class="input-container">
+            <input name="diet" class="input" />
+            <label class="label">Dietary tag</label>
+            <div class="topline"></div>
+            <div class="underline"></div>
+          </div>
+          <div class="input-container">
+            <input name="maxCookingTime" type="number" min="1" class="input" />
+            <label class="label">Max minutes</label>
+            <div class="topline"></div>
+            <div class="underline"></div>
+          </div>
+          <label class="container">
+            <input type="checkbox" name="live" value="true" />
+            <div class="checkmark"></div>
+            Live search
+          </label>
+          <div class="input-container">
+            <select name="sortBy" class="input">
+              <option value="">Sort by</option>
+              <option value="profile">Profile relevance</option>
+              <option value="ratingDesc">Best rating</option>
+              <option value="ratingAsc">Lowest rating</option>
+              <option value="timeAsc">Fastest</option>
+              <option value="timeDesc">Longest</option>
+              <option value="titleAsc">Title A–Z</option>
+              <option value="titleDesc">Title Z–A</option>
+            </select>
+            <label class="label">Sort by</label>
+            <div class="topline"></div>
+            <div class="underline"></div>
+          </div>
+          <button type="submit" class="button">Search</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div id="recipes" class="recipe-grid"></div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" hidden></div>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
+

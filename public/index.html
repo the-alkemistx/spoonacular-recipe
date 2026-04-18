@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Management System</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <div class="shell nav-row">
+        <a class="brand" href="/">Recipe Management</a>
+        <nav class="site-nav">
+          <a href="/">Home</a>
+          <a href="/recipes.html">Recipes</a>
+          <a href="/profile.html">Profile</a>
+          <a href="/auth.html">Auth</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell page">
+      <section class="panel hero-simple">
+        <p class="eyebrow">Welcome to Recipe Hub</p>
+        <h1>Discover, Save, and Share Delicious Recipes</h1>
+        <p class="lead">
+          Explore a world of culinary delights with our comprehensive recipe management system.
+          Find recipes by diet, cuisine, and cooking time, create your personal profile, and share your reviews.
+        </p>
+        <div class="actions">
+          <a class="button-link" href="/recipes.html">Browse Recipes</a>
+          <a class="button-link button-link-secondary" href="/profile.html">Create Profile</a>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Why Choose Recipe Hub?</h2>
+        <div class="two-col">
+          <div>
+            <h3>Personalized Experience</h3>
+            <ul class="plain-list">
+              <li>Search recipes tailored to your dietary preferences</li>
+              <li>Save your favorite recipes to your profile</li>
+              <li>Get recommendations based on your tastes</li>
+              <li>Track your cooking history and reviews</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Community Features</h3>
+            <ul class="plain-list">
+              <li>Rate and review recipes from other users</li>
+              <li>Discover trending and popular dishes</li>
+              <li>Share your own recipe creations</li>
+              <li>Connect with fellow food enthusiasts</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Get Started Today</h2>
+        <p>Join thousands of users who have discovered their next favorite meal through Recipe Hub. Whether you're a seasoned chef or just starting out, our platform makes cooking fun and easy.</p>
+        <div class="actions">
+          <a class="button-link" href="/auth.html">Sign Up Now</a>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" hidden></div>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
+

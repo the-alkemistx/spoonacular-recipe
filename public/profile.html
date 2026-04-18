@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile | Recipe Management</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="profile">
+    <header class="site-header">
+      <div class="shell nav-row">
+        <a class="brand" href="/">Recipe Management</a>
+        <nav class="site-nav">
+          <a href="/">Home</a>
+          <a href="/recipes.html">Recipes</a>
+          <a href="/profile.html">Profile</a>
+          <a href="/auth.html">Auth</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell page">
+      <form id="profile-form" class="panel stack" action="#" method="post" onsubmit="return false;">
+        <h1>Your profile</h1>
+        <p class="muted">Save your dietary preferences so searching and planning feels more personal.</p>
+        <div class="input-container">
+          <input name="fullName" class="input" />
+          <label class="label">Full Name</label>
+          <div class="topline"></div>
+          <div class="underline"></div>
+        </div>
+        <div class="input-container">
+          <select name="cookingSkillLevel" class="input">
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+          </select>
+          <label class="label">Cooking Skill Level</label>
+          <div class="topline"></div>
+          <div class="underline"></div>
+        </div>
+        <div class="input-container">
+          <input name="dietaryPreferences" class="input" />
+          <label class="label">Dietary Preferences (comma separated)</label>
+          <div class="topline"></div>
+          <div class="underline"></div>
+        </div>
+        <div class="input-container">
+          <input name="allergies" class="input" />
+          <label class="label">Allergies (comma separated)</label>
+          <div class="topline"></div>
+          <div class="underline"></div>
+        </div>
+        <div class="input-container">
+          <input name="preferredIngredients" class="input" />
+          <label class="label">Preferred Ingredients (comma separated)</label>
+          <div class="topline"></div>
+          <div class="underline"></div>
+        </div>
+        <div class="input-container">
+          <input name="avoidedIngredients" class="input" />
+          <label class="label">Avoided Ingredients (comma separated)</label>
+          <div class="topline"></div>
+          <div class="underline"></div>
+        </div>
+        <button type="submit" class="button">Save Profile</button>
+      </form>
+    </main>
+
+    <div id="toast" class="toast" hidden></div>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
+
